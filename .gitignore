@@ -1,0 +1,15 @@
+# Ignore Python virtual environments
+venv/
+_pycache_/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore secrets and credentials
+.env
+serviceAccountKey.json
+
+# Ignore local JSON data
+reminders_*.json
+diary_*.json

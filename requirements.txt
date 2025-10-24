@@ -1,0 +1,7 @@
+streamlit
+streamlit-option-menu
+pyrebase4
+google-generativeai
+pytesseract
+Pillow
+PyMuPDF
