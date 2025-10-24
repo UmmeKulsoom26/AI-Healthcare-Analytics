@@ -1,3 +1,4 @@
+--upgrade pyrebase4
 streamlit
 streamlit-option-menu
 pyrebase4
